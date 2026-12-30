@@ -9,7 +9,11 @@ cannot drive it.
 
 **Status:** version 0.5 works on a real Mac mini G4 under AmigaOS 4.1:
 ping, full 1500-byte frames and fragmented 3000/8000-byte pings. It has
-been tested with one adapter on one machine, so treat it as experimental.
+been tested with one adapter on two machines, so treat it as experimental.
+Version 0.6 copies packets through the native hook that Roadshow offers
+(`S2_SANA2HOOK`) instead of its 68k functions; tested on a 17" PowerBook G4
+(PowerBook5,7): files identical both ways, 661 full packets a second (1 MB/s,
+the limit of USB 1.1) at 4 % of the processor, fragmented pings of 8000 bytes.
 
 ## Building
 
